@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "firstname": "Aarav",
+    "lastname": "Sharma",
+    "email": "aarav.sharma@company.com",
+    "department": "Engineering",
+    "position": "Software Engineer",
+    "salary": 850000
+  },
+  {
+    "id": 2,
+    "firstname": "Fatima",
+    "lastname": "Khan",
+    "email": "fatima.khan@company.com",
+    "department": "Human Resources",
+    "position": "HR Business Partner",
+    "salary": 650000
+  },
+  {
+    "id": 3,
+    "firstname": "Rohit",
+    "lastname": "Verma",
+    "email": "rohit.verma@company.com",
+    "department": "Finance",
+    "position": "Financial Analyst",
+    "salary": 720000
+  },
+  {
+    "id": 4,
+    "firstname": "Neha",
+    "lastname": "Iyer",
+    "email": "neha.iyer@company.com",
+    "department": "Marketing",
+    "position": "Marketing Manager",
+    "salary": 900000
+  },
+  {
+    "id": 5,
+    "firstname": "Vikram",
+    "lastname": "Patel",
+    "email": "vikram.patel@company.com",
+    "department": "Operations",
+    "position": "Operations Lead",
+    "salary": 800000
+  }
+]

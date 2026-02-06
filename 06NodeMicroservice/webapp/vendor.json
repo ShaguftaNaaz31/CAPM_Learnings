@@ -1,0 +1,42 @@
+[
+  {
+    "id": "V001",
+    "name": "Alpha Supplies Pvt Ltd",
+    "email": "contact@alphasupplies.com",
+    "phone": "+91-9812345678",
+    "address": "Plot 21, Industrial Area Phase 2, Chandigarh, India",
+    "status": "active"
+  },
+  {
+    "id": "V002",
+    "name": "BrightTech Solutions",
+    "email": "sales@brighttechsolutions.com",
+    "phone": "+91-9898765432",
+    "address": "4th Floor, Tech Park, Madhapur, Hyderabad, Telangana, India",
+    "status": "active"
+  },
+  {
+    "id": "V003",
+    "name": "GreenLeaf Traders",
+    "email": "info@greenleaftraders.com",
+    "phone": "+91-9765432109",
+    "address": "56, Market Road, Ernakulam, Kochi, Kerala, India",
+    "status": "inactive"
+  },
+  {
+    "id": "V004",
+    "name": "Nova Industrial Services",
+    "email": "support@novaindustrial.com",
+    "phone": "+91-9123987654",
+    "address": "Unit 18, MIDC Estate, Pimpri-Chinchwad, Pune, Maharashtra, India",
+    "status": "active"
+  },
+  {
+    "id": "V005",
+    "name": "Skyline Distributors",
+    "email": "admin@skylinedistributors.com",
+    "phone": "+91-9001122334",
+    "address": "No. 9, Outer Ring Road, KR Puram, Bengaluru, Karnataka, India",
+    "status": "inactive"
+  }
+]

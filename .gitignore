@@ -1,0 +1,122 @@
+############################################
+# DEPENDENCIES (auto-generated)
+############################################
+
+# Node.js dependencies (recreated via npm install)
+node_modules/
+bower_components/
+
+# npm cache
+.npm/
+
+
+############################################
+# BUILD & GENERATED OUTPUT
+############################################
+
+# Build folders (do NOT commit generated code)
+dist/
+build/
+out/
+
+# SAP CAP generated artifacts (VERY IMPORTANT)
+gen/
+
+# Java / Maven build output
+target/
+
+# Test & coverage output
+coverage/
+reports/
+test-results/
+
+
+############################################
+# ENVIRONMENT FILES & SECRETS
+############################################
+
+# Environment variables (DB credentials, tokens, ports)
+.env
+.env.*
+*.local
+
+# Certificates & keys (never commit)
+*.pem
+*.key
+*.crt
+
+
+############################################
+# LOG FILES
+############################################
+
+# Application & debug logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+############################################
+# DATABASE & LOCAL RUNTIME DATA
+############################################
+
+# CAP local database files
+.db/
+*.db
+
+# Temporary runtime data
+tmp/
+temp/
+
+
+############################################
+# CACHE FILES
+############################################
+
+# Tooling & framework caches
+.cache/
+.ui5/
+
+
+############################################
+# IDE / EDITOR CONFIGURATION
+############################################
+
+# VS Code / BAS settings (user-specific)
+.vscode/
+
+# IntelliJ / WebStorm
+.idea/
+*.iml
+
+
+############################################
+# OPERATING SYSTEM FILES
+############################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+
+############################################
+# PYTHON (if ever used)
+############################################
+
+__pycache__/
+*.pyc
+venv/
+
+
+############################################
+# OPTIONAL / ADVANCED
+############################################
+
+# Backup & temp files
+*~
+*.swp
+*.bak

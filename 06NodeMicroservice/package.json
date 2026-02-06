@@ -1,0 +1,22 @@
+{
+  "name": "06nodemicroservice",
+  "version": "1.0.0",
+  "description": "my life first node microservice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "btp",
+    "capm",
+    "microservice"
+  ],
+  "author": "naaz",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

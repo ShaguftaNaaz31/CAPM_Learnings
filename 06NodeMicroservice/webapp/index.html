@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Funny Humpty Dumpty</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      overflow: hidden;
+    }
+
+    .scene {
+      text-align: center;
+      position: relative;
+    }
+
+    /* Humpty */
+    .humpty {
+      width: 180px;
+      height: 220px;
+      background: #fff4cc;
+      border-radius: 50%;
+      margin: auto;
+      position: relative;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: wobble 2s infinite;
+    }
+
+    .eye {
+      width: 20px;
+      height: 20px;
+      background: #000;
+      border-radius: 50%;
+      position: absolute;
+      top: 70px;
+    }
+
+    .eye.left { left: 50px; }
+    .eye.right { right: 50px; }
+
+    .mouth {
+      width: 60px;
+      height: 30px;
+      border-bottom: 5px solid #000;
+      border-radius: 0 0 50px 50px;
+      position: absolute;
+      bottom: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .arms {
+      position: absolute;
+      top: 110px;
+      width: 100%;
+    }
+
+    .arm {
+      width: 60px;
+      height: 6px;
+      background: #000;
+      position: absolute;
+      top: 0;
+    }
+
+    .arm.left {
+      left: -40px;
+      transform: rotate(-20deg);
+    }
+
+    .arm.right {
+      right: -40px;
+      transform: rotate(20deg);
+    }
+
+    /* Balloons */
+    .balloon {
+      width: 50px;
+      height: 65px;
+      border-radius: 50%;
+      position: absolute;
+      bottom: -100px;
+      animation: float 6s infinite ease-in;
+    }
+
+    .balloon::after {
+      content: "";
+      width: 2px;
+      height: 40px;
+      background: #555;
+      position: absolute;
+      left: 50%;
+      top: 65px;
+    }
+
+    .red { background: #ff6b6b; left: -100px; animation-delay: 0s; }
+    .yellow { background: #feca57; left: 200px; animation-delay: 1s; }
+    .purple { background: #a55eea; left: 350px; animation-delay: 2s; }
+
+    h1 {
+      margin-top: 20px;
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    p {
+      color: #fff;
+      font-size: 18px;
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(5deg); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-600px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <div class="humpty">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="mouth"></div>
+      <div class="arms">
+        <div class="arm left"></div>
+        <div class="arm right"></div>
+      </div>
+    </div>
+
+    <div class="balloon red"></div>
+    <div class="balloon yellow"></div>
+    <div class="balloon purple"></div>
+
+    <h1>Humpty Dumpty 🎉</h1>
+    <p>“Relax… I’m NOT sitting on the wall today!” 😄</p>
+  </div>
+</body>
+</html>
